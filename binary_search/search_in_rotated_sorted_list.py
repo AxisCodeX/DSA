@@ -8,8 +8,6 @@ def search(arr,target):
 
 
     while low <= high:
-
-
         mid = (low + high)//2
         print("mid : ",arr[mid])
         print("high", high,arr[high])
